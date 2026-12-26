@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#3730a3" />
+    <meta
+      name="description"
+      content="StepLens finds the first wrong line in a student's maths working and names the mistake. Free, offline, no account."
+    />
+    <title>StepLens: find the first wrong step</title>
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <script type="module" crossorigin src="./assets/index-CwFh3AZR.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bi4eObzz.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect x="2" y="2" width="28" height="28" rx="7" fill="#3730a3" />
+            <circle cx="13.5" cy="14" r="6" fill="none" stroke="#fff" stroke-width="2.6" />
+            <line x1="18" y1="18.5" x2="24" y2="24.5" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+            <path d="M10.6 14.2l2 2 3.6-4" fill="none" stroke="#a5f3fc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <div>
+            <div class="brand-name">StepLens</div>
+            <div class="brand-tag">Find the first wrong step</div>
+          </div>
+        </div>
+        <nav class="tabs" aria-label="Main">
+          <button class="tab" data-tab="check" aria-current="page">Check</button>
+          <button class="tab" data-tab="dashboard">Dashboard</button>
+          <button class="tab" data-tab="teacher">Teacher</button>
+          <button class="tab" data-tab="about">How it works</button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="wrap" tabindex="-1">
+      <!-- CHECK -->
+      <section id="view-check" class="view" aria-labelledby="check-title">
+        <h1 id="check-title" class="visually-hidden">Check maths working</h1>
+        <div class="grid-check">
+          <div class="card">
+            <label class="field-label" for="working">Paste or type your working. One step per line.</label>
+            <textarea
+              id="working"
+              class="working"
+              rows="9"
+              spellcheck="false"
+              autocomplete="off"
+              autocapitalize="off"
+              placeholder="For example:&#10;2x + 3 = 11&#10;2x = 11 - 3&#10;2x = 8&#10;x = 4"
+              aria-describedby="working-help"
+            ></textarea>
+            <p id="working-help" class="help">
+              Use <code>×</code> or <code>*</code> for multiply, <code>÷</code> or <code>/</code> for divide,
+              <code>^</code> for powers, <code>%</code> for percent. You can write <code>20% of 800</code> and
+              labels like <code>Area = 8 × 5 = 40</code>. Each line is one step.
+            </p>
+            <div class="row wrap gap">
+              <div class="grow">
+                <label class="field-label small" for="topic">Topic</label>
+                <select id="topic" class="select">
+                  <option value="auto">Detect the topic for me</option>
+                </select>
+              </div>
+            </div>
+            <div class="chips" id="examples" aria-label="Example working"></div>
+            <div class="row gap wrap actions">
+              <button id="check-btn" class="btn primary" type="button">Check my working</button>
+              <button id="clear-btn" class="btn ghost" type="button">Clear</button>
+            </div>
+          </div>
+
+          <div id="result" class="result" aria-live="polite"></div>
+        </div>
+        <div class="card how-strip">
+          <h2 class="h3">What StepLens checks</h2>
+          <p class="muted">
+            Every line is read by a small maths parser. StepLens compares each line with the one before it, finds
+            the first line that does not follow, names the likely misconception, and gives you a short practice
+            question to prove you fixed it. It runs fully in your browser and works offline.
+          </p>
+        </div>
+      </section>
+
+      <!-- DASHBOARD -->
+      <section id="view-dashboard" class="view" hidden aria-labelledby="dash-title">
+        <div class="view-head">
+          <div>
+            <h1 id="dash-title">Your dashboard</h1>
+            <p class="muted">Saved on this device only. No account, no internet needed.</p>
+          </div>
+          <button id="reset-btn" class="btn ghost small" type="button">Reset progress</button>
+        </div>
+        <div id="dash" class="stack"></div>
+      </section>
+
+      <!-- TEACHER -->
+      <section id="view-teacher" class="view" hidden aria-labelledby="teacher-title">
+        <div class="view-head">
+          <div>
+            <h1 id="teacher-title">Teacher class view</h1>
+            <p class="muted">Create a class code and import students' session summaries. Everything stays on this device.</p>
+          </div>
+        </div>
+        <div id="teacher" class="stack"></div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="view-about" class="view" hidden aria-labelledby="about-title">
+        <div class="view-head">
+          <div>
+            <h1 id="about-title">How StepLens works</h1>
+            <p class="muted">A small, honest tour of the method, the benchmark and the limits.</p>
+          </div>
+        </div>
+        <div id="about" class="stack"></div>
+      </section>
+    </main>
+
+    <div id="modal-root"></div>
+    <footer class="footer">
+      <div class="wrap">
+        StepLens · ConstructEd 2026 · Free, offline, no account · Built with AI coding tools (see "How it works")
+      </div>
+    </footer>
+  </body>
+</html>
