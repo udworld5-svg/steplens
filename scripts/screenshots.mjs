@@ -37,8 +37,9 @@ try {
   await page.locator('#fu-btn').click();
   await wait(120);
 
-  // --- 01 student input: typed working, topic chosen, ready to check
+  // --- 01 student input: clean input state (clear the previous result), typed working, topic chosen
   await page.locator('.tabs .tab[data-tab="check"]').click();
+  await page.locator('#clear-btn').click();
   await page.locator('#topic').selectOption('linear-equations');
   await page.locator('#working').fill('5x - 7 = 18\n5x = 18 - 7\n5x = 11\nx = 2.2');
   await page.evaluate(() => window.scrollTo(0, 0));
