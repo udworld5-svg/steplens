@@ -1,0 +1,76 @@
+{
+  "total": 40,
+  "firstWrongLineAccuracy": {
+    "hits": 40,
+    "total": 40,
+    "pct": "100.0%"
+  },
+  "misconceptionAccuracyWhenLineRight": {
+    "hits": 40,
+    "total": 40,
+    "pct": "100.0%"
+  },
+  "correctSamples": {
+    "hits": 14,
+    "total": 14,
+    "pct": "100.0%"
+  },
+  "wrongSamplesLine": {
+    "hits": 26,
+    "total": 26,
+    "pct": "100.0%"
+  },
+  "byTopic": {
+    "linear-equations": {
+      "total": 8,
+      "line": 8,
+      "mis": 8,
+      "linePct": "100.0%",
+      "misPct": "100.0%"
+    },
+    "simplifying-expressions": {
+      "total": 6,
+      "line": 6,
+      "mis": 6,
+      "linePct": "100.0%",
+      "misPct": "100.0%"
+    },
+    "fractions": {
+      "total": 5,
+      "line": 5,
+      "mis": 5,
+      "linePct": "100.0%",
+      "misPct": "100.0%"
+    },
+    "percentages": {
+      "total": 5,
+      "line": 5,
+      "mis": 5,
+      "linePct": "100.0%",
+      "misPct": "100.0%"
+    },
+    "ratio-proportion": {
+      "total": 4,
+      "line": 4,
+      "mis": 4,
+      "linePct": "100.0%",
+      "misPct": "100.0%"
+    },
+    "bodmas": {
+      "total": 6,
+      "line": 6,
+      "mis": 6,
+      "linePct": "100.0%",
+      "misPct": "100.0%"
+    },
+    "area-perimeter": {
+      "total": 6,
+      "line": 6,
+      "mis": 6,
+      "linePct": "100.0%",
+      "misPct": "100.0%"
+    }
+  },
+  "misses": [],
+  "generatedAt": "2026-12-26"
+}

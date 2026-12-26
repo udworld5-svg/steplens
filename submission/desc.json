@@ -1,0 +1,45 @@
+{
+  "title": "StepLens",
+  "tagline": "Finds the first wrong line in a student's maths working and names the mistake.",
+  "hackathon": "ConstructEd 2026 (Devpost id 32228)",
+  "theme": "Understand and Diagnose",
+  "track": "App / software",
+  "participant": "Udipta Patgiri (solo, 13+)",
+  "tags": [
+    "education",
+    "mathematics",
+    "diagnosis",
+    "misconceptions",
+    "offline-first",
+    "progressive-web-app",
+    "vanilla-javascript",
+    "no-backend",
+    "students",
+    "teachers"
+  ],
+  "video": "submission/steplens-demo.mp4",
+  "repo": "https://github.com/udworld5-svg/steplens",
+  "live": "https://udworld5-svg.github.io/steplens/",
+  "screenshots": [
+    {
+      "file": "submission/shots/01-student-input.png",
+      "caption": "Student input: the working is typed one step per line, the topic can be picked or detected, and example workings are one tap away."
+    },
+    {
+      "file": "submission/shots/02-first-wrong-step.png",
+      "caption": "First wrong step: StepLens marks line 2 as the first wrong line, names the misconception (sign error when moving a term across the equals sign) and explains it in plain words with a worked correction."
+    },
+    {
+      "file": "submission/shots/03-followup-check.png",
+      "caption": "Follow-up check: one practice question on the same misconception, a hint, and a live answer check that marks the misconception as reviewed."
+    },
+    {
+      "file": "submission/shots/04-dashboard.png",
+      "caption": "Student dashboard (localStorage, offline): sessions checked, all-correct sessions, daily streak, what to review, mistakes per topic and the most common misconceptions."
+    },
+    {
+      "file": "submission/shots/05-teacher-class-view.png",
+      "caption": "Teacher class view: a local class code, imported student session summaries as JSON, the class's most common misconceptions with counts, and a suggested next lesson."
+    }
+  ]
+}
